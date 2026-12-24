@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Comments from '../../../components/Comments.astro';
+import MoreSpotlights from '../../../components/MoreSpotlights.astro';
+---
+
+<BaseLayout
+  title="Kilmer Siding, California, MO - Business Spotlight - Caleb McGennis"
+  description="A look at Kilmer Siding, Windows and More: a small, Christian, family-run exterior contractor in California, Missouri, serving mid-Missouri since 2005."
+  type="article"
+  publishedTime="2026-12-11"
+  author="Caleb Michael McGennis"
+>
+  <section class="bg-soho-white py-20 md:py-32 px-4 border-b border-gray-200">
+    <div class="container mx-auto max-w-4xl">
+      <a href="/blog/spotlights" class="inline-flex items-center text-mcgennis-navy hover:text-mcgennis-gold transition-colors mb-8">
+        &larr; Back to Spotlights
+      </a>
+      <img src="/images/spotlights/kilmer/logo.svg" alt="Kilmer Siding logo" class="h-24 w-auto mb-6 rounded-lg p-3" style="background:#efe6d2;" loading="eager" decoding="async" />
+      <p class="uppercase tracking-widest text-sm font-semibold mb-4" style="color:#b8995a;">Business Spotlight</p>
+      <h1 class="text-5xl md:text-6xl font-display font-bold mb-8 text-gray-900 leading-tight tracking-tight">
+        Kilmer Siding, Windows and More
+      </h1>
+      <div class="h-1 w-24 bg-brass-horizontal rounded-full shadow-sm mb-8"></div>
+      <p class="text-2xl text-gray-500 font-light mb-8">A family-run exterior contractor in California, Missouri, that has been at it since 2005.</p>
+      <div class="flex items-center gap-4 text-gray-500">
+        <span>By Caleb Michael McGennis</span>
+        <span>&bull;</span>
+        <time datetime="2026-12-11">December 11, 2026</time>
+      </div>
+    </div>
+  </section>
+
+  <article class="py-16 px-4">
+    <div class="container mx-auto max-w-3xl prose prose-lg">
+      <p class="text-xl text-gray-600 leading-relaxed mb-8 font-light">
+        Kilmer Siding is a small, Christian, family-run exterior contractor in California, Missouri. The business started in 2005. Its owners describe the start this way: "a truck, a brake and a handshake."
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">What They Do</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">The services include:</p>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li>Siding and aluminum siding repair</li>
+        <li>Replacement windows</li>
+        <li>Soffit and fascia</li>
+        <li>Gutters</li>
+        <li>Decks, ramps, and railings</li>
+        <li>Stone veneer</li>
+        <li>Hail and storm damage repair</li>
+        <li>Metal roofing</li>
+        <li>Chimney chases and exterior water damage and flashing</li>
+      </ul>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        They offer free estimates and say their work is insured. A certificate of insurance is available on request.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Their Values</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Four values guide the work: family from start to finish, honest work, no cheap vinyl, and faith first. Colossians 3:23 sums it up: "Whatever you do, work at it with all your heart, as working for the Lord."
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Where They Work</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Kilmer Siding is based at 108 Railroad Avenue, California, MO 65018. They serve about 60 miles around the shop, including Jefferson City, Tipton, Boonville, Sedalia, Columbia, Fulton, Versailles, Eldon, and the Lake of the Ozarks.
+      </p>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        They have done work for the Jefferson City Fire Department and the T&amp;J Fire Department.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Contact</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li><strong>Phone:</strong> (573) 644-4072</li>
+        <li><strong>Email:</strong> kilmersiding@gmail.com</li>
+        <li><strong>Website:</strong> <a href="https://www.kilmersiding.com" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">kilmersiding.com</a></li>
+        <li><strong>Hours:</strong> Monday through Friday, 7:00 AM to 5:00 PM</li>
+      </ul>
+
+
+    <div class="rounded-xl p-8 my-8 not-prose flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style="background:#efe6d2; color:#292929;">
+      <p class="text-lg font-semibold" style="color:#292929;">Get a free estimate</p>
+      <a href="https://www.kilmersiding.com" target="_blank" rel="noopener noreferrer" class="inline-block rounded-lg px-6 py-3 font-semibold" style="background:#b8995a; color:#ffffff;;">Visit kilmersiding.com</a>
+    </div>
+    </div>
+  </article>
+
+  <MoreSpotlights current="kilmer-siding-california-mo" />
+
+  <Comments />
+</BaseLayout>
