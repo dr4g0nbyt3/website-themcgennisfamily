@@ -1,0 +1,22 @@
+---
+// Shared 'More Spotlights' block: links three other spotlights (wrapping) plus the hub.
+const spotlights = [{"slug": "pregnancy-help-center-jefferson-city", "name": "The Well Clinic", "kind": "Organization Spotlight"}, {"slug": "revival-iv-hydration-lake-ozark", "name": "Revival IV Hydration", "kind": "Business Spotlight"}, {"slug": "hillbilly-hydration-mid-missouri", "name": "Hillbilly Hydration", "kind": "Business Spotlight"}, {"slug": "lifepointe-church-fulton", "name": "LifePointe Church", "kind": "Church Spotlight"}, {"slug": "joshua-travel-insurance-missionaries", "name": "Joshua Travel Insurance", "kind": "Business Spotlight"}, {"slug": "freeway-ministries-jefferson-city", "name": "Freeway Ministries", "kind": "Organization Spotlight"}, {"slug": "kling-crew-haiti-missionaries", "name": "The Kling Crew", "kind": "Missionary Spotlight"}, {"slug": "kilmer-siding-california-mo", "name": "Kilmer Siding", "kind": "Business Spotlight"}, {"slug": "kept-auto-ashland-mobile-detailing", "name": "Kept Auto", "kind": "Business Spotlight"}, {"slug": "sports-crusaders-holts-summit", "name": "Sports Crusaders", "kind": "Ministry Spotlight"}, {"slug": "whats-the-process-for", "name": "What's the Process For", "kind": "Business Spotlight"}, {"slug": "joyce-and-julia-co", "name": "Joyce & Julia Co.", "kind": "Business Spotlight"}];
+const { current } = Astro.props;
+const i = spotlights.findIndex((s) => s.slug === current);
+const related = [1, 2, 3].map((n) => spotlights[(i + n) % spotlights.length]);
+---
+
+<section class="container mx-auto max-w-3xl px-4 py-12 border-t border-gray-200">
+  <h2 class="text-2xl font-display font-bold mb-6 text-gray-900 tracking-tight">More Spotlights</h2>
+  <ul class="grid gap-4 sm:grid-cols-3">
+    {related.map((s) => (
+      <li>
+        <a href={`/blog/spotlights/${s.slug}`} class="block h-full rounded-xl border border-gray-200 p-5 hover:border-mcgennis-gold transition-colors">
+          <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">{s.kind}</p>
+          <p class="font-semibold text-gray-900">{s.name}</p>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="mt-6"><a href="/blog/spotlights" class="underline text-mcgennis-navy hover:text-mcgennis-gold transition-colors">See all spotlights</a></p>
+</section>

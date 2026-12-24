@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Comments from '../../../components/Comments.astro';
+import MoreSpotlights from '../../../components/MoreSpotlights.astro';
+---
+
+<BaseLayout
+  title="Sports Crusaders, Holts Summit - Ministry Spotlight - Caleb McGennis"
+  description="A look at Sports Crusaders: a Christian sports ministry in Holts Summit, Missouri, using camps and local churches to share the Gospel since 1994."
+  type="article"
+  publishedTime="2026-12-12"
+  author="Caleb Michael McGennis"
+>
+  <section class="bg-soho-white py-20 md:py-32 px-4 border-b border-gray-200">
+    <div class="container mx-auto max-w-4xl">
+      <a href="/blog/spotlights" class="inline-flex items-center text-mcgennis-navy hover:text-mcgennis-gold transition-colors mb-8">
+        &larr; Back to Spotlights
+      </a>
+      <img src="/images/spotlights/sports-crusaders/logo-lockup-transparent.webp" alt="Sports Crusaders logo: a blue and red cross inside a circle, with On Mission Through Sports" class="h-24 w-auto mb-6" loading="eager" decoding="async" />
+      <p class="uppercase tracking-widest text-sm font-semibold mb-4" style="color:#c92436;">Ministry Spotlight</p>
+      <h1 class="text-5xl md:text-6xl font-display font-bold mb-8 text-gray-900 leading-tight tracking-tight">
+        Sports Crusaders
+      </h1>
+      <div class="h-1 w-24 rounded-full shadow-sm mb-8" style="background:#0275ad;"></div>
+      <p class="text-2xl text-gray-500 font-light mb-8">On Mission Through Sports: connecting people to Jesus Christ through sports.</p>
+      <div class="flex items-center gap-4 text-gray-500">
+        <span>By Caleb Michael McGennis</span>
+        <span>&bull;</span>
+        <time datetime="2026-12-12">December 12, 2026</time>
+      </div>
+    </div>
+  </section>
+
+  <article class="py-16 px-4">
+    <div class="container mx-auto max-w-3xl prose prose-lg">
+      <p class="text-xl text-gray-600 leading-relaxed mb-8 font-light">
+        Sports Crusaders is a Christian sports ministry based in Holts Summit, Missouri. It was founded in 1994 by Bobby Shows and partners with the Missouri Baptist Convention.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">How It Works</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        A local church invites the ministry in, a trained staff team coaches for the week, and a Bible lesson called Half-Time makes the Gospel plain. The ministry works alongside the church, so every camp is shaped by the community it serves.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">What They Offer</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li><strong>Christian Sports Camps</strong></li>
+        <li><strong>Recreation Camps</strong></li>
+        <li><strong>eSports Camps</strong></li>
+        <li><strong>International Camps</strong>, which have run in 14 countries since 1998</li>
+      </ul>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Thirty Years of Impact</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li>57,391 campers reached</li>
+        <li>6,378 professions of faith</li>
+        <li>More than 60,000 Bibles distributed</li>
+        <li>407 partner churches</li>
+      </ul>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Who Leads</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Tricia Alberts is the Executive Director and has served since 2010.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">My Review</h2>
+      <div class="rounded-xl p-8 my-8 not-prose" style="background:#0a2e44; color:#ffffff; border-left:8px solid #c92436;">
+        <p class="leading-relaxed mb-4" style="color:#ffffff;">Sports Crusaders is a high-investment ministry for the gospel of Jesus Christ. As video games become their newest common ground.</p>
+        <p class="leading-relaxed" style="color:#ffffff;">They work so they can share the gospel with groups that aren't normally reached.</p>
+      </div>
+
+      <div class="rounded-xl p-8 my-8 not-prose flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style="background:#0275ad; color:#ffffff;">
+        <p class="text-lg font-semibold" style="color:#ffffff;">Support the next camp</p>
+        <a href="https://www.sportscrusaders.org/donate" target="_blank" rel="noopener noreferrer" class="inline-block rounded-lg px-6 py-3 font-semibold" style="background:#ffffff; color:#0275ad;">Donate at sportscrusaders.org</a>
+      </div>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Contact</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li><strong>Address:</strong> 434 South Summit Drive, Holts Summit, MO</li>
+        <li><strong>Phone:</strong> (573) 896-6095</li>
+        <li><strong>Email:</strong> info@sportscrusaders.org</li>
+        <li><strong>Hours:</strong> Monday through Friday, 9:00 AM to 5:00 PM</li>
+        <li><strong>Website:</strong> <a href="https://www.sportscrusaders.org" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">sportscrusaders.org</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <MoreSpotlights current="sports-crusaders-holts-summit" />
+
+  <Comments />
+</BaseLayout>

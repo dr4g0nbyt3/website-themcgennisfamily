@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Comments from '../../../components/Comments.astro';
+import MoreSpotlights from '../../../components/MoreSpotlights.astro';
+---
+
+<BaseLayout
+  title="What's the Process For - Business Spotlight - Caleb McGennis"
+  description="What's the Process For helps businesses document, share, and train their team on their processes, so knowledge stays in the business."
+  type="article"
+  publishedTime="2026-12-12"
+  author="Caleb Michael McGennis"
+>
+  <section class="bg-soho-white py-20 md:py-32 px-4 border-b border-gray-200">
+    <div class="container mx-auto max-w-4xl">
+      <a href="/blog/spotlights" class="inline-flex items-center text-mcgennis-navy hover:text-mcgennis-gold transition-colors mb-8">
+        &larr; Back to Spotlights
+      </a>
+      <img src="/images/spotlights/wtpf/logo.webp" alt="What's the Process For logo: four colored arrows in blue, green, yellow, and red around a white center" class="h-24 w-24 mb-6 rounded-lg p-2" style="background:#ffffff;" loading="eager" decoding="async" />
+      <p class="uppercase tracking-widest text-sm font-semibold mb-4" style="color:#2563eb;">Business Spotlight</p>
+      <h1 class="text-5xl md:text-6xl font-display font-bold mb-8 text-gray-900 leading-tight tracking-tight">
+        What's the Process For
+      </h1>
+      <div class="h-1 w-24 rounded-full shadow-sm mb-8" style="background:#2563eb;"></div>
+      <p class="text-2xl text-gray-500 font-light mb-8">Helping businesses document what they do, so they can do it better.</p>
+      <div class="flex items-center gap-4 text-gray-500">
+        <span>By Caleb Michael McGennis</span>
+        <span>&bull;</span>
+        <time datetime="2026-12-12">December 12, 2026</time>
+      </div>
+    </div>
+  </section>
+
+  <article class="py-16 px-4">
+    <div class="container mx-auto max-w-3xl prose prose-lg">
+      <p class="text-xl text-gray-600 leading-relaxed mb-8 font-light">
+        Full disclosure: What's the Process For is my company, so I'm biased. I'll stick to what it does and why.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">The Problem</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Most businesses know how to do their work, but they struggle to write it down. PDFs get lost, Word documents go out of date, and what the best employee knows stays in that employee's head. When people leave, that knowledge goes with them. Managers answer the same questions every week, and new hires learn by trial and error.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">What It Does</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li><strong>Import existing processes.</strong> Upload PDFs and Word documents, and they're converted automatically.</li>
+        <li><strong>Document and share.</strong> Put every process in one place where your team can find it.</li>
+        <li><strong>Train your team.</strong> New hires can learn the way the business actually works, without waiting on a manager.</li>
+      </ul>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Who It's For</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        It's built for small and growing businesses, especially ones with more than one location, a fast-changing team, or a founder who is tired of being the only one who knows how things get done.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Why I Built It</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        I kept seeing the same problem: knowledge leaving with people, managers repeating themselves, and new hires left to figure things out alone. I wanted something that makes it simple to document how a business works and lets the team train itself. It's the tool I wished I'd had.
+      </p>
+
+      <div class="rounded-xl p-8 my-8 not-prose flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style="background:#2563eb; color:#ffffff;">
+        <p class="text-lg font-semibold" style="color:#ffffff;">Try it on your processes</p>
+        <a href="https://www.whatstheprocessfor.com" target="_blank" rel="noopener noreferrer" class="inline-block rounded-lg px-6 py-3 font-semibold" style="background:#ffffff; color:#2563eb;">Visit whatstheprocessfor.com</a>
+      </div>
+
+    </div>
+  </article>
+
+  <MoreSpotlights current="whats-the-process-for" />
+
+  <Comments />
+</BaseLayout>

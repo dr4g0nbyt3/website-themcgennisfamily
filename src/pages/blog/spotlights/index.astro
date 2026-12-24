@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+// bg = card background, fg = text on the card, accent = button and swatch border color,
+// colors = the full brand palette shown on the card.
+const spotlights = [
+  { slug: 'pregnancy-help-center-jefferson-city', name: 'The Well Clinic', kind: 'Organization Spotlight', logo: '/images/spotlights/well-clinic/logo-color.webp', bg: '#003d65', fg: '#ffffff', accent: '#159da9', colors: ['#003d65', '#159da9', '#eeedda'] },
+  { slug: 'revival-iv-hydration-lake-ozark', name: 'Revival IV Hydration', kind: 'Business Spotlight', logo: '/images/spotlights/revival-iv/logo.webp', bg: 'linear-gradient(135deg,#9333ea,#ff006e)', fg: '#ffffff', accent: '#00d4ff', colors: ['#ff006e', '#9333ea', '#00d4ff'] },
+  { slug: 'hillbilly-hydration-mid-missouri', name: 'Hillbilly Hydration', kind: 'Business Spotlight', logo: '/images/spotlights/hillbilly/logo.webp', bg: '#1f2937', fg: '#ffffff', accent: '#9ca3af', colors: ['#1f2937', '#4b5563', '#9ca3af'] },
+  { slug: 'lifepointe-church-fulton', name: 'LifePointe Church', kind: 'Church Spotlight', logo: '/images/spotlights/lifepointe/logo.webp', bg: '#e8611a', fg: '#ffffff', accent: '#f28c28', colors: ['#e8611a', '#f28c28', '#faf8f5'] },
+  { slug: 'joshua-travel-insurance-missionaries', name: 'Joshua Travel Insurance', kind: 'Business Spotlight', logo: '/images/spotlights/joshua/logo.svg', bg: '#1877fe', fg: '#ffffff', accent: '#56e4fc', colors: ['#1877fe', '#56e4fc', '#f3f7fd'] },
+  { slug: 'freeway-ministries-jefferson-city', name: 'Freeway Ministries', kind: 'Organization Spotlight', logo: '/images/spotlights/freeway/logo-color.png', bg: '#163b49', fg: '#ffffff', accent: '#f2b33d', colors: ['#163b49', '#f2b33d', '#f7f6f2'] },
+  { slug: 'kling-crew-haiti-missionaries', name: 'The Kling Crew', kind: 'Missionary Spotlight', logo: '/images/spotlights/kling/logo-full-circle.png', bg: '#1a4259', fg: '#ffffff', accent: '#ec6f2d', colors: ['#1a4259', '#ec6f2d', '#58c1dd', '#c43d5c', '#b3d235'] },
+  { slug: 'kilmer-siding-california-mo', name: 'Kilmer Siding', kind: 'Business Spotlight', logo: '/images/spotlights/kilmer/logo.svg', bg: '#efe6d2', fg: '#292929', accent: '#b8995a', colors: ['#efe6d2', '#b8995a', '#292929'] },
+  { slug: 'kept-auto-ashland-mobile-detailing', name: 'Kept Auto', kind: 'Business Spotlight', logo: '/images/spotlights/kept/logo.svg', bg: '#111111', fg: '#f2f2f0', accent: '#e10600', colors: ['#111111', '#f2f2f0', '#e10600'] },
+  { slug: 'sports-crusaders-holts-summit', name: 'Sports Crusaders', kind: 'Ministry Spotlight', logo: '/images/spotlights/sports-crusaders/logo-lockup-transparent.webp', bg: '#0a2e44', fg: '#ffffff', accent: '#c92436', colors: ['#0275ad', '#c92436', '#0a2e44'] },
+  { slug: 'whats-the-process-for', name: "What's the Process For", kind: 'Business Spotlight', logo: '/images/spotlights/wtpf/logo.webp', bg: '#2563eb', fg: '#ffffff', accent: '#ffffff', colors: ['#2563eb', '#ffffff', '#1f2937'] },
+  { slug: 'joyce-and-julia-co', name: 'Joyce & Julia Co.', kind: 'Business Spotlight', logo: null, bg: '#8f2b22', fg: '#f3e7d2', accent: '#2e5a86', colors: ['#8f2b22', '#f3e7d2', '#2e5a86'] },
+];
+---
+
+<BaseLayout
+  title="Spotlights - Caleb McGennis"
+  description="Preview index of the business and organization spotlights."
+  type="website"
+  hideNewsletterPopup={true}
+>
+  <section class="bg-soho-white py-20 px-4 border-b border-gray-200">
+    <div class="container mx-auto max-w-4xl">
+      <p class="uppercase tracking-widest text-sm font-semibold mb-4 text-mcgennis-gold">Preview</p>
+      <h1 class="text-5xl font-display font-bold mb-6 text-gray-900 leading-tight tracking-tight">Spotlights</h1>
+      <p class="text-xl text-gray-600 font-light">Drafts for review. Not published.</p>
+    </div>
+  </section>
+
+  <section class="py-16 px-4">
+    <ul class="container mx-auto max-w-4xl space-y-6">
+      {spotlights.map((s) => (
+        <li class="rounded-xl p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6" style={`background:${s.bg}; color:${s.fg};`}>
+          <div class="flex items-center gap-5">
+            <div class="w-24 h-24 shrink-0 rounded-lg flex items-center justify-center p-2 bg-white">
+              {s.logo ? (
+                <img src={s.logo} alt={`${s.name} logo`} class="max-w-full max-h-full object-contain" loading="lazy" decoding="async" />
+              ) : (
+                <span class="text-center text-xs font-semibold leading-tight" style={`color:${s.bg};`}>{s.name}</span>
+              )}
+            </div>
+            <div>
+              <p class="text-sm uppercase tracking-widest opacity-80">{s.kind}</p>
+              <p class="text-xl font-semibold">{s.name}</p>
+            </div>
+          </div>
+          <a href={`/blog/spotlights/${s.slug}`} class="inline-block rounded-lg px-5 py-2.5 font-semibold shrink-0" style={`background:${s.accent}; color:${s.bg === s.accent ? s.fg : (s.accent === '#ffffff' || s.accent === '#f3e7d2' ? s.bg : '#ffffff')};`}>Open draft</a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

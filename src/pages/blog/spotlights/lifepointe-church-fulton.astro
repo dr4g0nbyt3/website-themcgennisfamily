@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Comments from '../../../components/Comments.astro';
+import MoreSpotlights from '../../../components/MoreSpotlights.astro';
+---
+
+<BaseLayout
+  title="LifePointe Church, Fulton - Business Spotlight - Caleb McGennis"
+  description="A look at LifePointe Church in Fulton, Missouri: what they believe, when they meet, and how to visit."
+  type="article"
+  publishedTime="2026-12-11"
+  author="Caleb Michael McGennis"
+>
+  <section class="bg-soho-white py-20 md:py-32 px-4 border-b border-gray-200">
+    <div class="container mx-auto max-w-4xl">
+      <a href="/blog/spotlights" class="inline-flex items-center text-mcgennis-navy hover:text-mcgennis-gold transition-colors mb-8">
+        &larr; Back to Spotlights
+      </a>
+      <img src="/images/spotlights/lifepointe/logo.webp" alt="LifePointe Church logo" class="h-20 w-20 rounded-full mb-6" loading="eager" decoding="async" />
+      <p class="uppercase tracking-widest text-sm font-semibold mb-4" style="color:#e8611a;">Church Spotlight</p>
+      <h1 class="text-5xl md:text-6xl font-display font-bold mb-8 text-gray-900 leading-tight tracking-tight">
+        LifePointe Church, Fulton
+      </h1>
+      <div class="h-1 w-24 bg-brass-horizontal rounded-full shadow-sm mb-8"></div>
+      <p class="text-2xl text-gray-500 font-light mb-8">A church in Fulton, Missouri that says its aim is simple: you belong here.</p>
+      <div class="flex items-center gap-4 text-gray-500">
+        <span>By Caleb Michael McGennis</span>
+        <span>&bull;</span>
+        <time datetime="2026-12-11">December 11, 2026</time>
+      </div>
+    </div>
+  </section>
+
+  <article class="py-16 px-4">
+    <div class="container mx-auto max-w-3xl prose prose-lg">
+      <p class="text-xl text-gray-600 leading-relaxed mb-8 font-light">
+        LifePointe Church meets at 721 Bluff Street in Fulton. Its tagline is "You Belong Here."
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">When They Meet</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li><strong>Sundays:</strong> 8:00 AM, 9:30 AM, and 11:00 AM</li>
+        <li>Services run about 70 minutes.</li>
+        <li>Kids ministry runs during every service.</li>
+        <li>Student ministry covers grades 6 through 12.</li>
+      </ul>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Who Leads</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Frank Whitney serves as Interim Pastor.      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Where They Serve</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        LifePointe serves Fulton, Callaway County, Kingdom City, Auxvasse, Holts Summit, and Jefferson City.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">My Review</h2>
+      <div class="rounded-xl p-8 my-8 not-prose" style="background:#e8611a; border-left:8px solid #f28c28;">
+        <p class="leading-relaxed text-white">LifePointe is an authentically raw church focused on reaching the lost.</p>
+      </div>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Get Involved</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li><a href="https://lifepointefulton.com" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">Visit the church's website</a> to plan your first Sunday.</li>
+        <li><a href="https://lifepointefulton.churchcenter.com/groups" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">Find a group</a> to get connected.</li>
+        <li><a href="https://lifepointefulton.churchcenter.com/giving" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">Give</a> through their Church Center page.</li>
+        <li>Follow along on <a href="https://www.facebook.com/LifePointeofFulton" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">Facebook</a> or <a href="https://instagram.com/LifePointe_lpf" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">Instagram</a>.</li>
+        <li>Find them at <a href="https://www.google.com/maps/place/721+Bluff+St,+Fulton,+MO+65251" target="_blank" rel="noopener noreferrer" class="text-mcgennis-navy hover:text-mcgennis-gold transition-colors underline">721 Bluff Street, Fulton</a>.</li>
+      </ul>
+
+    <div class="rounded-xl p-8 my-8 not-prose flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style="background:#e8611a; color:#ffffff;">
+      <p class="text-lg font-semibold" style="color:#ffffff;">Plan your first visit</p>
+      <a href="https://lifepointefulton.com" target="_blank" rel="noopener noreferrer" class="inline-block rounded-lg px-6 py-3 font-semibold" style="background:#ffffff; color:#e8611a;;">Visit lifepointefulton.com</a>
+    </div>
+    </div>
+  </article>
+
+  <MoreSpotlights current="lifepointe-church-fulton" />
+
+  <Comments />
+</BaseLayout>

@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Comments from '../../../components/Comments.astro';
+import MoreSpotlights from '../../../components/MoreSpotlights.astro';
+---
+
+<BaseLayout
+  title="Joyce & Julia Co. - Business Spotlight - Caleb McGennis"
+  description="Joyce & Julia Co. makes hand-thrown, hand-painted rental plates for long tables, made on a farm by Nene and Julia."
+  type="article"
+  publishedTime="2026-12-12"
+  author="Caleb Michael McGennis"
+>
+  <section class="py-20 md:py-32 px-4 border-b" style="background:#f3e7d2; border-color:#8f2b22;">
+    <div class="container mx-auto max-w-4xl">
+      <a href="/blog/spotlights" class="inline-flex items-center hover:opacity-80 transition-opacity mb-8" style="color:#8f2b22;">
+        &larr; Back to Spotlights
+      </a>
+      <p class="uppercase tracking-widest text-sm font-semibold mb-4" style="color:#8f2b22;">Business Spotlight</p>
+      <h1 class="text-5xl md:text-6xl font-display font-bold mb-8 leading-tight tracking-tight" style="color:#3a2a25;">
+        Joyce &amp; Julia Co.
+      </h1>
+      <div class="h-1 w-24 rounded-full shadow-sm mb-8" style="background:#2e5a86;"></div>
+      <p class="text-2xl font-light mb-8" style="color:#3a2a25;">Hand-thrown, hand-painted rental plates for long tables, including weddings.</p>
+      <div class="flex items-center gap-4" style="color:#3a2a25;">
+        <span>By Caleb Michael McGennis</span>
+        <span>&bull;</span>
+        <time datetime="2026-12-12">December 12, 2026</time>
+      </div>
+    </div>
+  </section>
+
+  <article class="py-16 px-4">
+    <div class="container mx-auto max-w-3xl prose prose-lg">
+      <p class="text-xl text-gray-600 leading-relaxed mb-8 font-light">
+        Joyce &amp; Julia Co. rents out hand-thrown, hand-painted plates for long tables, including weddings. There is no retail shop and no custom orders for now. It's a rental business, and the plates are made on a farm.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Where It Started</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Nene has always believed everyday things should be lovely. Her kitchen cupboard held a jumble of painted plates, some from church sales, some gifts, and a few she painted herself. Sunday dinner never matched, and it was always better for it. The company takes its name from her.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">Who Makes the Plates</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        Julia grew up at Nene's table and found her way to the potter's wheel. She throws, trims, and paints every rental plate on the farm. She paints freehand, so no two plates come out exactly the same.
+      </p>
+      <p class="text-gray-600 leading-relaxed mb-6">
+        After each firing, every plate goes to Nene for approval. The ones that pass are counted into the rental crates.
+      </p>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">What They Rent</h2>
+      <ul class="list-disc pl-6 mb-6 text-gray-600 space-y-2">
+        <li>Dinner plates</li>
+        <li>Salad plates</li>
+        <li>Dessert plates</li>
+        <li>Soup bowls</li>
+        <li>Serving platters</li>
+        <li>Pitchers and jugs</li>
+      </ul>
+
+      <div class="rounded-xl p-8 my-8 not-prose flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4" style="background:#8f2b22; color:#f3e7d2;">
+        <p class="text-lg font-semibold" style="color:#f3e7d2;">See the rental plates</p>
+        <a href="https://www.joyceandjulia.com" target="_blank" rel="noopener noreferrer" class="inline-block rounded-lg px-6 py-3 font-semibold" style="background:#f3e7d2; color:#8f2b22;">Visit joyceandjulia.com</a>
+      </div>
+
+      <h2 class="text-3xl font-display font-bold mt-12 mb-6 text-gray-900 tracking-tight">My Review</h2>
+      <div class="rounded-xl p-8 my-8 not-prose" style="background:#f3e7d2; color:#3a2a25; border-left:8px solid #2e5a86;">
+        <p class="leading-relaxed">My sister makes the most unique clay pottery in the Midwest. Her pottery is a must-have, standout addition for a wedding reception.</p>
+      </div>
+    </div>
+  </article>
+
+  <MoreSpotlights current="joyce-and-julia-co" />
+
+  <Comments />
+</BaseLayout>
